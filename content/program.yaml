@@ -9,7 +9,10 @@
 # 16 November 2026), times, titles, speakers, and speaker notes. Tarang
 # Khangaonkar's note is his own (17 November 2026). The agenda gives
 # registration as 08:00-08:35 and the welcome as 08:30; registration is
-# shown ending at 08:30. Days 2 and 3: draft agenda v2.3 (28 October 2026).
+# shown ending at 08:30. Changes marked in red in John Delaney's "Current
+# Agenda for Day 1" (13 December 2026): 08:35-10:40 times, two videos,
+# the 16:05 talks, and the closing times and leads. Days 2 and 3: draft
+# agenda v2.3 (28 October 2026).
 # Names appear only where the agenda does not mark them as tentative. Held
 # back until confirmed or reviewed: the Welcome to the land (tribal
 # reviewer), the experimental Vltava interlude, and the Day 3 Esri talk.
@@ -73,7 +76,7 @@ days:
           - name: Joel Thornton
             about: Maggie Walker Dean, College of the Environment, University of Washington.
       - time: "08:35"
-        end: "08:50"
+        end: "08:55"
         title: "Urban Sea Systems: what they are, where they are, and why they are important"
         type: plenary
         speakers:
@@ -84,8 +87,8 @@ days:
               Commission (SOPAC); 29 years with the USGS, Distinguished Service;
               past director of Moss Landing Marine Laboratories; professor
               emeritus, San José State University.
-      - time: "08:50"
-        end: "09:05"
+      - time: "08:55"
+        end: "09:10"
         title: "The Internet-connected Salish Sea: Highlights from the Canadian Salish Sea Workshop"
         type: plenary
         speakers:
@@ -94,8 +97,8 @@ days:
               Past President and CEO of ONC. Named an Officer of the Order of
               Canada on 11 May 2023. Former Assistant Director of the White House
               Office of Science and Technology Policy.
-      - time: "09:05"
-        end: "09:15"
+      - time: "09:10"
+        end: "09:20"
         title: GeoHazards in an evolving world of novel sensors
         type: plenary
         speakers:
@@ -103,8 +106,8 @@ days:
             about: >-
               Jerome M. Paros Endowed Chair in Sensor Networks; inaugural director
               of the Paros Geohazards Center.
-      - time: "09:15"
-        end: "09:45"
+      - time: "09:20"
+        end: "09:50"
         title: "Keynote: Urban Seas, digital twins, and the blue (and new blue) economy"
         type: plenary
         speakers:
@@ -113,17 +116,17 @@ days:
               11th Administrator of the National Oceanic and Atmospheric
               Administration; member of the National Academy of Engineering;
               formerly of the Office of Naval Research.
-      - time: "09:45"
-        end: "10:15"
+      - time: "09:50"
+        end: "10:10"
         title: "Keynote: The Columbia Basin as precedent: fifty years of co-managed science at basin scale"
         type: plenary
-        description: Preliminary title.
+        description: Preliminary title. By video.
         speakers:
           - name: Zachary Penney
             about: Director of Strategic Initiatives, Columbia River Inter-Tribal Fish Commission (CRITFC).
           - name: Barry Thom
             about: Executive Director, Pacific States Marine Fisheries Commission (PSMFC).
-      - time: "10:15"
+      - time: "10:10"
         end: "10:40"
         title: Coffee break
         type: break
@@ -150,6 +153,7 @@ days:
         end: "11:55"
         title: "Salish Sea and Columbia River Operational Forecast System: a digital twin for circulation, biogeochemical cycles, and toxics fate and transport"
         type: plenary
+        description: By video.
         speakers:
           # His own description (17 November 2026), not the agenda's.
           - name: Tarang Khangaonkar
@@ -214,24 +218,32 @@ days:
               Intergovernmental Panel on Climate Change Sixth Assessment Report
               (Working Group II). Co-lead investigator on the Alaska Climate
               Integrated Modeling Project (ACLIM).
+      # Agenda of 13 December 2026: two 10-minute talks in the 16:05-16:25 slot.
       - time: "16:05"
+        end: "16:15"
+        title: Social Science Considerations for Fostering Enduring Change
+        type: talk
+        speakers:
+          - name: Sara Jo Breslow
+      - time: "16:15"
         end: "16:25"
-        title: Why an Urban Sea System like the Salish requires a Complex Adaptive Digital Twin ensemble to capture its full behavior
-        type: plenary
-        description: Speaker to be announced.
+        title: "Modeling What Matters: Toward Integrated Models of Social–Ecological Systems"
+        type: talk
+        speakers:
+          - name: Phil Levin
       - time: "16:25"
-        end: "17:00"
+        end: "16:55"
         title: "Open forum: comments welcome"
         type: working
         description: >-
           The graphic of a pristine and a modern Urban Sea System goes up on the
           large screen: which set of issues is yours? Moderators: Anna Sulc and
           Jeff Harris.
-      - time: "17:00"
+      - time: "16:55"
         end: "17:15"
         title: "What happens on Days 2 and 3; breakout sign-up for the Day 2 focused sessions"
         type: plenary
-        leads: [Kate Moran, Jeff Harris, John R. Delaney]
+        leads: [H. Gary Greene, Kate Moran, John R. Delaney]
       - time: "17:15"
         title: Posters, conversation, and cash bar
         type: social
