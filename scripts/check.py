@@ -248,6 +248,18 @@ def main() -> int:
             for k, r in enumerate(s.get("resources") or []):
                 req(r, ["title", "url"], f"{sw} → resources[{k}]")
                 check_url(r.get("url"), f"{sw} → resources[{k}]")
+        bo = d.get("breakouts")
+        if bo:
+            bw = f"{where} → breakouts"
+            req(bo, ["heading", "blocks"], bw)
+            for k, b in enumerate(bo.get("blocks") or []):
+                req(b, ["title"], f"{bw} → blocks[{k}]")
+                for m, g in enumerate(b.get("groups") or []):
+                    gw = f"{bw} → blocks[{k}] → groups[{m}]"
+                    req(g, ["title"], gw)
+                    for lead in g.get("leads") or []:
+                        if lead not in pub_names:
+                            warn(gw, f"lead {lead!r} is not a published person; rendered as plain text")
 
     # ---- partners --------------------------------------------------------
     partners = data["partners"]

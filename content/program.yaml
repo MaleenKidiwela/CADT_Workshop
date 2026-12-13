@@ -12,7 +12,9 @@
 # shown ending at 08:30. Changes marked in red in John Delaney's "Current
 # Agenda for Day 1" (13 December 2026): 08:35-10:40 times, two videos,
 # the 16:05 talks, and the closing times and leads. Days 2 and 3: draft
-# agenda v2.3 (28 October 2026).
+# agenda v2.3 (28 October 2026), replaced on 13 December 2026 by the
+# organizers' "Day Two of Urban Sea System Meeting Dec 16" (schedules and
+# breakouts for Days 2 and 3).
 # Names appear only where the agenda does not mark them as tentative. Held
 # back until confirmed or reviewed: the Welcome to the land (tribal
 # reviewer), the experimental Vltava interlude, and the Day 3 Esri talk.
@@ -38,9 +40,9 @@ status_note: >-
 timezone_label: All times Pacific Standard Time (UTC-8)
 arc: >-
   Day 1 is open to all and sets out why Urban Seas matter, from hazards to the
-  living sea. Day 2 builds a first specification of how the seven modules connect,
-  and tests it against three worked cascades. Day 3 turns the specification into
-  decisions: who holds the twin, what to build first, and who will carry it.
+  living sea. Day 2 works in breakout groups, first by discipline, then across the
+  whole system. Day 3 sets goals, timelines, and organization, and writing teams
+  draft the workshop synopsis.
 
 type_labels:
   plenary: ""   # empty: no tag shown
@@ -252,133 +254,285 @@ days:
         type: social
         description: "University Village is six blocks away. [See the map](#venue)."
 
+  # Days 2 and 3: "Day Two of Urban Sea System Meeting Dec 16" (tentative
+  # schedule and breakout descriptions, December 2026).
   - id: day-2
     label: Day 2
     theme: Breakouts
     date: 2026-12-16
     summary: >-
-      For invited participants. Day 2 builds the specification from two directions.
-      The system lens asks how the region's models must connect. The user lens asks
-      who will use the twin and what they need to know. The two meet in the
-      afternoon's worked cascades. Each session runs in three spaces at once.
+      For invited participants. In the morning, four breakout groups work by
+      discipline. After a report from each group, a second round of breakouts
+      builds on the morning's discussions and sets out next steps. Tentative
+      schedule: times may change, depending on how long the breakout groups need
+      to come to agreement.
     sessions:
+      - time: "08:00"
+        end: "08:30"
+        title: Coffee and pastries
+        type: break
       - time: "08:30"
-        title: Coffee; what the Day 1 couplings board tells us
-        type: break
-      - time: "08:45"
-        title: "How today works: the system lens and the user lens"
+        end: "09:25"
+        title: "General plenary: Day 2 activities and hopes for Day 3"
         type: plenary
-        leads: [John R. Delaney, Shiori Sasaki]
-      - time: "09:00"
-        title: "Round A: the seven modules, in three spaces"
+      - time: "09:30"
+        end: "10:30"
+        title: "Breakouts: the four groups begin"
         type: working
         description: >-
-          The physical system: hydrodynamics and circulation, weather and climate,
-          watersheds and runoff. The living and polluted system: ecological systems,
-          pollution of air and water. The built and hazardous system: ports and
-          supply chains, hazards. Each group corrects and extends a coupling table
-          already filled in from the module summaries.
-      - time: "10:15"
+          Group 1: marine ecology systems, hydrodynamics and marine circulation,
+          watersheds and runoff, climate and weather. Group 2: hazards, ports and
+          trade, pollution, climate and water. Group 3: novel technology and
+          autonomous sensors. Group 4: diverse data stewardship. Each group is
+          described below the schedule.
+      - time: "10:30"
+        end: "10:45"
         title: Coffee
         type: break
-      - time: "10:35"
-        title: "Round A continues: finish the table and mark the three missing couplings that matter most"
+      - time: "10:50"
+        end: "12:00"
+        title: The same breakouts continue in the same rooms
         type: working
-      - time: "11:25"
-        title: Report-backs, five minutes per module
-        type: plenary
       - time: "12:00"
-        title: Lunch
+        end: "12:45"
+        title: Box lunches and informal discussion
         type: break
-      - time: "12:45"
-        title: "Round B: three cross-cutting groups"
+      - time: "12:50"
+        end: "13:20"
+        title: Plenary report from each breakout
+        type: plenary
+      - time: "13:30"
+        end: "15:00"
+        title: Second round of breakouts
         type: working
         description: >-
-          Real-time sensing above sea level. Sub-sea measurement, from streams and
-          estuaries out to the Pacific. Educational gaming and public use. Each group
-          also names the people who would use its part of the twin.
-      - time: "14:15"
-        title: Coffee
+          Details depend on how the morning discussions go. Potential breakout 1:
+          Modeling What Matters (conservation applications). Potential breakout 2:
+          On-Ramps for Moving from Science to Decision-Making (management
+          applications).
+      - time: "15:00"
+        end: "15:25"
+        title: Afternoon coffee
         type: break
-      - time: "14:45"
-        title: Worked cascades, through the eyes of the people who must decide
+      - time: "15:30"
+        end: "16:40"
+        title: "Second round of breakouts, if needed: articulating next steps"
         type: working
-        description: >-
-          A Rainier debris flow into the Nisqually valley, as a county emergency
-          manager lives it. Watershed nutrients and a summer heat wave in southern
-          Puget Sound, as a shellfish grower and a public health officer see it.
-          Rising tanker traffic through Haro Strait, underwater noise, and the
-          orcas, as a port operations manager and a whale researcher weigh it.
-      - time: "16:00"
-        title: Report-backs, ten minutes per cascade
+        description: Each potential breakout sets out steps for 2027 and for 2035 and beyond.
+      - time: "16:45"
+        end: "17:30"
+        title: Report-out of all breakout products
         type: plenary
-      - time: "16:30"
-        title: The day's open questions, and what Day 3 must decide
-        type: plenary
-      - time: "17:00"
-        title: Close
-        type: break
-      - time: "18:30"
-        title: Hosted dinner for workshop participants
+      - time: "17:30"
+        end: "18:30"
+        title: Move to Piatti's for the group dinner
         type: social
+    breakouts:
+      heading: Day 2 breakouts
+      blocks:
+        - title: "Block 1, morning: discipline-focused breakouts"
+          groups:
+            - title: "Breakout 1: Hydrodynamics, Marine Ecology, Watersheds and Weather-Climate"
+              leads: [Jan Newton, Kathryn Sobocinski]
+              text: >-
+                This group will examine how the physical and living water of the
+                Salish Sea connect, from rainfall and river runoff through
+                estuarine circulation to the ecosystems that depend on them.
+                Following Jan Newton's idea of clustering modules into pillars,
+                participants will map which observations and models exist for each
+                module, at what spatial and temporal resolution, and where they
+                already pass information to one another. The weather and climate
+                module, as the most mature, serves as the common forcing for all
+                of them.
+              questions: >-
+                Which variables does each module need from its neighbors, and at
+                what resolution and latency? Where are the largest observational
+                gaps between the watershed and marine models? Which forecasts would
+                managers use first?
+              outcome: >-
+                A table of each module's inputs, outputs, data sources, models and
+                contacts, which defines the interfaces an agent would call to run
+                or query each model.
+            - title: "Breakout 2: Hazards, Ports and Supply Chains, Pollution"
+              leads: [H. Gary Greene]
+              leads_note: with the UW Paros GeoHazards Center
+              text: >-
+                This group will consider how natural and human hazards, including
+                earthquakes, landslides, storms, spills and air and water
+                pollution, propagate through the built environment of the region,
+                with the port system and its supply chains as the anchor.
+                Following Gary Greene's charge, participants will assess the
+                compatibility of the datasets used by each module, the resilience
+                of present sensor networks during an event, and the obstacles to
+                integrating these modules into a forecasting sub-system.
+              questions: >-
+                Which hazard scenarios matter most to port and supply chain
+                operators? Which data can be shared across modules as they are,
+                and which must be standardized? Which sensors fail first during an
+                event, and what would fill that gap?
+              outcome: >-
+                Three to five hazard scenarios, each written as a chain of
+                triggers, affected assets and required data, which an agent could
+                follow to assemble an impact assessment.
+            - title: "Breakout 3: Novel Technology and Autonomous Sensors, 10 to 20 Year Horizon"
+              leads: [Dana Manalang, Jeff Harris]
+              text: >-
+                This group will design an observing strategy that can be deployed
+                in the next five to ten years and can grow as new capabilities
+                emerge. Starting from resident subsea vehicles, distributed
+                acoustic sensing on cables, and in-situ genomic sampling,
+                participants will consider which tools work together, how to
+                deploy and sustain them, and how the same toolbox can both
+                validate the digital twin and open new exploratory science. The
+                practical 2027 goal of sentinel cross-sections on existing cabled
+                observatories, ferry routes and acoustic arrays gives a concrete
+                starting point.
+              questions: >-
+                Which existing platforms could host new sensors in 2027? How should
+                eDNA samples be co-registered with physical profiles? What would a
+                low-cost sensor kit for other urban seas contain, and who would
+                fund it?
+              outcome: >-
+                An inventory of observing platforms with their measured variables,
+                metadata standards and deployment status, so an agent can identify
+                which sensors can answer a given question and where a new sensor
+                would add the most information.
+            - title: "Breakout 4: Data Stewardship"
+              leads: [Jonathan Whiting]
+              leads_note: PNNL
+              text: >-
+                This group will address how to receive, archive, curate and serve
+                very different kinds of data, including civic sensors, subsea
+                telemetry, Indigenous knowledge and commercial logistics, so that
+                Tribal Nations, port operators, local governments, educators and
+                residents can all use the twin safely and equitably. Participants
+                will sketch a federated data system built on open standards, with
+                tiered access rules that protect Tribal data sovereignty and
+                proprietary port data.
+              questions: >-
+                Which open standards should the twin adopt from the start? Who
+                decides access for each class of data, and how is that recorded?
+                How can communities contribute validated observations back into
+                the archive?
+              outcome: >-
+                A catalog schema and a set of access rules written so that an
+                agent can discover, retrieve and cite data while respecting
+                sovereignty and proprietary restrictions.
+        - title: "Block 2, afternoon: interconnection breakouts"
+          intro: >-
+            After the report-out, participants regroup so that each afternoon group
+            includes members of every morning breakout. Each group follows one
+            event through the whole system, for example an atmospheric river traced
+            from rainfall to runoff, landslides, sediment and contaminant delivery,
+            port disruption and ecological response, or a large earthquake traced
+            from shaking to infrastructure damage, spills and recovery. The aim is
+            to make the links between modules explicit and to find where they
+            break.
+          questions: >-
+            At each step, which module hands what to the next, and in what form?
+            Where does the chain depend on a model or dataset that does not yet
+            exist? Which decision could be made earlier if the chain worked end to
+            end?
+          outcome: >-
+            A linked workflow for each event, listing the order of model calls, the
+            data passed between them and the checks needed at each step. Together
+            with the morning tables, this is the specification of a multi-agent
+            system in which each module is a tool and the event workflow is the
+            plan.
 
   - id: day-3
     label: Day 3
-    theme: Governance and what persists
+    theme: Framing and synthesis
     date: 2026-12-17
     summary: >-
-      For invited participants. Day 3 turns the specification into decisions: who
-      holds the twin, what to build first, and who will carry it. It ends with a
-      joint statement. We close at 3:00 so people can travel.
+      For invited participants. The morning plenary discusses goals, timelines,
+      participants, organization, and potential funding scenarios, and selects the
+      committee that will write the workshop synopsis. Writing teams then work
+      through the day, and a closing plenary sums up next steps. Tentative
+      schedule: times may change.
     sessions:
-      - time: "08:30"
-        title: Coffee; the whole board on one screen
-        type: plenary
-        description: >-
-          The seven modules' coupling tables, combined overnight into one map of the
-          region's connections.
       - time: "09:00"
-        title: Cross-border society and governance
-        type: talk
-        leads: [Natalie Baloy]
-      - time: "09:30"
-        title: Governance breakouts, one per space
-        type: working
-        description: >-
-          Who hosts and who governs. Data: sharing, protection, and open formats.
-          What persists: people, funding, and hosting after December.
-      - time: "10:50"
+        title: "Plenary: goals, timelines, participants, organization, and potential funding scenarios"
+        type: plenary
+        description: Selection of the workshop synopsis writing committee (to be announced).
+      - time: "10:30"
+        end: "10:45"
         title: Coffee
         type: break
-      - time: "11:10"
-        title: Report-backs
-        type: plenary
-      - time: "11:40"
-        title: Lunch
-        type: break
-      - time: "12:30"
-        title: "Prioritize: impact against effort"
+      - time: "10:45"
+        end: "12:00"
+        title: Break into writing teams
         type: working
-        description: >-
-          The room places candidate first projects on a two-by-two of impact and
-          effort.
-        leads: [Shiori Sasaki]
+      - time: "12:00"
+        end: "13:00"
+        title: Box lunches and informal discussion
+        type: break
+      - time: "13:00"
+        end: "13:20"
+        title: Progress report from each writing team
+        type: plenary
       - time: "13:30"
-        title: The pilot and a phased roadmap, with owners
+        end: "15:00"
+        title: Writing teams continue
         type: working
-        description: >-
-          Choose one pilot for 2027, sketch the phases beyond it, and name a working
-          group and its members.
-      - time: "14:15"
-        title: The joint statement
-        type: plenary
-        description: >-
-          The conveners read a draft prepared from Days 1 and 2. The room amends it,
-          and those willing sign.
-        leads: [John R. Delaney, Kate Moran, H. Gary Greene]
-      - time: "14:45"
-        title: Closing words
-        type: plenary
       - time: "15:00"
-        title: Close
+        end: "15:30"
+        title: Afternoon coffee
         type: break
+      - time: "15:30"
+        end: "16:00"
+        title: Writing teams continue
+        type: working
+      - time: "16:30"
+        end: "17:00"
+        title: "Plenary: wrap up and summarize next steps"
+        type: plenary
+      - time: "17:00"
+        title: Adjourn
+        type: break
+    breakouts:
+      heading: Day 3 breakouts
+      blocks:
+        - title: Framing and synthesis
+          groups:
+            - title: "Potential breakout A: Social-Ecological Models and the Twin as Regional Infrastructure"
+              leads: [Sara Jo Breslow, Phil Levin]
+              text: >-
+                This session will ask what work the twin should do in the world,
+                how its goals interface with people, and at what scale it could
+                become shared digital infrastructure for the region or parts of it.
+              questions: >-
+                What are the broad social goals of the twin? Which human decisions
+                and behaviors should it represent? What would make the region treat
+                it as essential infrastructure?
+              outcome: >-
+                A list of social variables and decision points the twin should
+                represent, linked to the physical and ecological modules.
+            - title: "Potential breakout B: On-Ramps from Science to Decision-Making"
+              leads: [Anna Sulc]
+              text: >-
+                Following the framework of salience, credibility and legitimacy,
+                this session will identify whose needs the twin serves, which
+                voices are missing, and how the project will convene, translate,
+                collaborate and mediate between science and management.
+              questions: >-
+                Who is the audience for each output, and do we know they need it?
+                What has worked or failed in past science-to-management efforts?
+                Who still needs to be contacted?
+              outcome: >-
+                A register of user groups, their priority questions and the form in
+                which they want answers. These become the tasks the agents are
+                built to serve and the criteria by which we evaluate them.
+            - title: "Potential breakout C: Education and Serious Games"
+              text: >-
+                Building on the Chesapeake Bay Game, this session will consider how
+                the twin could be turned into learning tools that help middle and
+                high school students understand the social, economic and
+                ecological system they live in.
+              questions: >-
+                Which processes are simple enough to explore in a game and still
+                faithful to the science? Which schools or programs would pilot it?
+                What role could students play as contributors of observations?
+              outcome: >-
+                A small set of guided scenarios and plain-language questions that
+                an agent could answer from the twin for classroom use.

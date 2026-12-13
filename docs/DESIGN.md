@@ -50,6 +50,9 @@ so it stays a signal.
 - **Tabs** for program days, keyboard navigable, deep-linkable (`#day-2`).
 - **Timeline** rows: time column, title, type label, description, leads.
   Breaks are muted.
+- **Breakouts** below a day's timeline: a navy rule, block titles, and
+  plain bordered cards (no hover) with leads, description, questions, and
+  the agent-ready outcome.
 - **People** cards: circular photo or initials monogram.
 - **Logo tiles**: fixed height, logo centered, name text as fallback.
 - **Figure gallery** with a native `<dialog>` lightbox.

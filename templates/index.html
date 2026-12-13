@@ -285,6 +285,38 @@
           </li>
           {% endfor %}
         </ol>
+        {% if d.breakouts %}
+        <section class="breakouts" aria-labelledby="breakouts-{{ d.id }}">
+          <h3 class="breakouts-head" id="breakouts-{{ d.id }}">{{ d.breakouts.heading }}</h3>
+          {% for b in d.breakouts.blocks %}
+          <div class="bo-block">
+            <h4 class="bo-block-title">{{ b.title }}</h4>
+            {% if b.intro %}<p class="bo-intro">{{ b.intro | md_inline }}</p>{% endif %}
+            {% if b.questions or b.outcome %}
+            <dl class="bo-facts">
+              {% if b.questions %}<dt>Questions</dt><dd>{{ b.questions | md_inline }}</dd>{% endif %}
+              {% if b.outcome %}<dt>Agent-ready outcome</dt><dd>{{ b.outcome | md_inline }}</dd>{% endif %}
+            </dl>
+            {% endif %}
+            {% if b.groups %}
+            <div class="bo-grid">
+              {% for g in b.groups %}
+              <article class="bo-card">
+                <h5 class="bo-title">{{ g.title }}</h5>
+                {% if g.leads %}<p class="bo-leads">Led by {% for lead in g.leads %}{% if lead in team.by_name %}<a href="#person-{{ team.by_name[lead].slug }}">{{ lead }}</a>{% else %}<span>{{ lead }}</span>{% endif %}{% if loop.revindex == 2 %} and {% elif not loop.last %}, {% endif %}{% endfor %}{% if g.leads_note %}, {{ g.leads_note }}{% endif %}</p>{% endif %}
+                {% if g.text %}<p>{{ g.text | md_inline }}</p>{% endif %}
+                <dl class="bo-facts">
+                  {% if g.questions %}<dt>Questions</dt><dd>{{ g.questions | md_inline }}</dd>{% endif %}
+                  {% if g.outcome %}<dt>Agent-ready outcome</dt><dd>{{ g.outcome | md_inline }}</dd>{% endif %}
+                </dl>
+              </article>
+              {% endfor %}
+            </div>
+            {% endif %}
+          </div>
+          {% endfor %}
+        </section>
+        {% endif %}
       </div>
       {% endfor %}
     </div>

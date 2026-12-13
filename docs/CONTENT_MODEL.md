@@ -83,6 +83,11 @@ Icons available: `globe`, `layers`, `twin`, `wave`, `cloud`, `river`,
   working | session | social | break`, default `session`), optional
   `description` *(md)*, optional `leads[]` (names; matching `team.yaml`
   names become links), optional `resources[]` (`title`, `url`)
+- day `breakouts` (optional), shown below the day's timeline: `heading`,
+  `blocks[]` with `title`, optional `intro`, `questions`, `outcome` *(md)*,
+  and optional `groups[]`. A group has `title`, optional `leads[]` (names;
+  matching `team.yaml` names become links), optional `leads_note` (text after
+  the names, such as an institution), `text`, `questions`, `outcome` *(md)*
 
 ## team.yaml
 

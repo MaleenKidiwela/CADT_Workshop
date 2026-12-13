@@ -367,6 +367,23 @@ figcaption .credit { display: block; margin-top: 0.2rem; }
 .tl-item.is-working .tl-type { background: var(--teal-soft); color: var(--teal-deep); }
 .tl-item.is-plenary .tl-type { background: var(--navy); color: #fff; }
 
+/* Breakout descriptions, below a day's timeline */
+.breakouts { margin-top: 3rem; padding-top: 2rem; border-top: 2px solid var(--navy); }
+.breakouts-head { font-size: 1.35rem; margin-bottom: 0.5rem; }
+.bo-block { margin-top: 1.75rem; }
+.bo-block-title { font-size: 1rem; color: var(--teal-deep); margin-bottom: 0.75rem; }
+.bo-intro { color: var(--stone); max-width: 50rem; margin-bottom: 0.75rem; }
+.bo-block > .bo-facts { max-width: 50rem; }
+.bo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 1rem; }
+.bo-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.35rem; }
+.bo-title { font-size: 1rem; line-height: 1.35; margin-bottom: 0.35rem; }
+.bo-leads { font-size: 0.9rem; color: var(--stone); margin-bottom: 0.6rem; }
+.bo-leads a, .bo-leads span { color: var(--ink); font-weight: 600; }
+.bo-card > p:not(.bo-leads) { color: var(--stone); font-size: 0.95rem; }
+.bo-facts { margin: 0.75rem 0 0; font-size: 0.92rem; }
+.bo-facts dt { font-weight: 600; color: var(--ink); margin-top: 0.6rem; }
+.bo-facts dd { margin: 0.15rem 0 0; color: var(--stone); }
+
 /* ---------- participate ---------- */
 .audiences .card h3 { font-size: 1rem; }
 .outputs { margin-top: 3rem; align-items: start; }
