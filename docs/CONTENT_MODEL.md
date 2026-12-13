@@ -83,6 +83,8 @@ Icons available: `globe`, `layers`, `twin`, `wave`, `cloud`, `river`,
   working | session | social | break`, default `session`), optional
   `description` *(md)*, optional `leads[]` (names; matching `team.yaml`
   names become links), optional `resources[]` (`title`, `url`)
+- session `bullets[]` (optional): a bullet list under the session. Each entry
+  is text *(md)*, or `{text, bullets[]}` for one level of sub-bullets
 - day `breakouts` (optional), shown below the day's timeline: `heading`,
   `blocks[]` with `title`, optional `intro`, `questions`, `outcome` *(md)*,
   and optional `groups[]`. A group has `title`, optional `leads[]` (names;

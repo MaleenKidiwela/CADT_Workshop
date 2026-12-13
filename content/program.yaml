@@ -277,22 +277,26 @@ days:
         type: plenary
       - time: "09:30"
         end: "10:30"
-        title: "Breakouts: the four groups begin"
+        title: Initial stages of breakout groups talking together and beginning the process
         type: working
-        description: >-
-          Group 1: marine ecology systems, hydrodynamics and marine circulation,
-          watersheds and runoff, climate and weather. Group 2: hazards, ports and
-          trade, pollution, climate and water. Group 3: novel technology and
-          autonomous sensors. Group 4: diverse data stewardship. Each group is
-          described below the schedule.
+        bullets:
+          - "Breakout Group 1 (modules Marine Ecology Systems, Hydrodynamics & Marine Circulation, Watersheds & Runoff, Climate & Weather), led by Jan Newton and Kathryn Sobocinski"
+          - "Breakout Group 2 (modules Hazards, Ports & Trade, Pollution, Climate & Water), led by Gary Greene with the UW Paros GeoHazards Center"
+          - "Breakout Group 3 (Novel Tech & Autonomous Sensors), co-led by Dana Manalang and Jeff Harris"
+          - "Breakout Group 4 (Diverse Data Stewardship), led by Jonathan Whiting, PNNL"
       - time: "10:30"
         end: "10:45"
         title: Coffee
         type: break
       - time: "10:50"
         end: "12:00"
-        title: The same breakouts continue in the same rooms
+        title: Same breakout efforts continue in same rooms
         type: working
+        bullets:
+          - "Breakout Group 1 (modules Marine Ecology Systems, Hydrodynamics & Marine Circulation, Watersheds & Runoff, Climate & Weather)"
+          - "Breakout Group 2 (modules Hazards, Ports & Trade, Pollution, Climate & Water)"
+          - "Breakout Group 3 (Novel Tech & Autonomous Sensors)"
+          - "Breakout Group 4 (Diverse Data Stewardship)"
       - time: "12:00"
         end: "12:45"
         title: Box lunches and informal discussion
@@ -303,22 +307,24 @@ days:
         type: plenary
       - time: "13:30"
         end: "15:00"
-        title: Second round of breakouts
+        title: "Second round of breakouts: details based on success of morning discussions"
         type: working
-        description: >-
-          Details depend on how the morning discussions go. Potential breakout 1:
-          Modeling What Matters (conservation applications). Potential breakout 2:
-          On-Ramps for Moving from Science to Decision-Making (management
-          applications).
+        bullets:
+          - "Potential Breakout 1 (Modeling What Matters): conservation applications"
+          - "Potential Breakout 2 (On-Ramps for Moving from Science to Decision-Making): management applications"
       - time: "15:00"
         end: "15:25"
         title: Afternoon coffee
         type: break
       - time: "15:30"
         end: "16:40"
-        title: "Second round of breakouts, if needed: articulating next steps"
+        title: "Second round of breakouts (if necessary): articulating next steps"
         type: working
-        description: Each potential breakout sets out steps for 2027 and for 2035 and beyond.
+        bullets:
+          - text: "Potential Breakout 1 (Modeling What Matters): conservation applications"
+            bullets: [2027 steps, 2035+ steps]
+          - text: "Potential Breakout 2 (On-Ramps for Moving from Science to Decision-Making): management applications"
+            bullets: [2027 steps, 2035+ steps]
       - time: "16:45"
         end: "17:30"
         title: Report-out of all breakout products

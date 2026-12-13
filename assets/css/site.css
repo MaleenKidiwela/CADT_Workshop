@@ -356,6 +356,8 @@ figcaption .credit { display: block; margin-top: 0.2rem; }
 .tl-type { display: inline-block; vertical-align: 2px; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.15rem 0.5rem; border-radius: 4px; background: var(--fog-2); color: var(--stone); }
 .tl-body p { color: var(--stone); font-size: 0.95rem; margin-top: 0.4rem; }
 .tl-leads { font-size: 0.9rem; }
+.tl-items { margin: 0.5rem 0 0; padding-left: 1.1rem; list-style: disc; display: grid; gap: 0.3rem; font-size: 0.93rem; color: var(--stone); }
+.tl-items ul { margin: 0.25rem 0 0.15rem; padding-left: 1.1rem; list-style: circle; display: grid; gap: 0.15rem; }
 .tl-end { font-weight: 500; color: var(--stone); }
 .tl-speakers { list-style: none; margin: 0.45rem 0 0; padding: 0; display: grid; gap: 0.3rem; font-size: 0.92rem; color: var(--stone); }
 .tl-speakers a, .tl-speakers strong { color: var(--ink); font-weight: 600; }

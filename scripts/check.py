@@ -245,6 +245,11 @@ def main() -> int:
             for lead in s.get("leads") or []:
                 if lead not in pub_names:
                     warn(sw, f"lead {lead!r} is not a published person; rendered as plain text")
+            for k, it in enumerate(s.get("bullets") or []):
+                if isinstance(it, dict):
+                    req(it, ["text"], f"{sw} → bullets[{k}]")
+                elif not isinstance(it, str):
+                    err(f"{sw} → bullets[{k}]", "must be text or {text, bullets}")
             for k, r in enumerate(s.get("resources") or []):
                 req(r, ["title", "url"], f"{sw} → resources[{k}]")
                 check_url(r.get("url"), f"{sw} → resources[{k}]")
