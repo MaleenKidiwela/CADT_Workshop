@@ -281,7 +281,7 @@ days:
         type: working
         bullets:
           - "Breakout Group 1 (modules Marine Ecology Systems, Hydrodynamics & Marine Circulation, Watersheds & Runoff, Climate & Weather), led by Jan Newton and Kathryn Sobocinski"
-          - "Breakout Group 2 (modules Hazards, Ports & Trade, Pollution, Climate & Water), led by Gary Greene with the UW Paros GeoHazards Center"
+          - "Breakout Group 2 (modules Hazards, Ports & Trade, Pollution, Climate & Water), led by Gary Greene with the UW Paros Geohazards Center"
           - "Breakout Group 3 (Novel Tech & Autonomous Sensors), co-led by Dana Manalang and Jeff Harris"
           - "Breakout Group 4 (Diverse Data Stewardship), led by Jonathan Whiting, PNNL"
       - time: "10:30"
@@ -357,7 +357,7 @@ days:
                 managers use first?
             - title: "Breakout 2: Hazards, Ports and Supply Chains, Pollution"
               leads: [H. Gary Greene]
-              leads_note: with the UW Paros GeoHazards Center
+              leads_note: with the UW Paros Geohazards Center
               text: >-
                 This group will consider how natural and human hazards, including
                 earthquakes, landslides, storms, spills and air and water
