@@ -44,6 +44,10 @@ Files in `assets/img/people/`, cropped square from public profile photos.
   <https://www.ocean.washington.edu/home/William_Wilcock>
 - Maleen Kidiwela: GitHub profile picture; title and bio supplied by
   Maleen Kidiwela (November 2026).
+- Jeffrey Harris: Google Scholar profile photo, link supplied by the maintainer
+  (December 2026); the same photo is on his ENPC Saint-Venant Hydraulics
+  Laboratory page. Affiliation from the maintainer (December 2026).
+  <https://lhsv.ip-paris.fr/membres/jeffrey-harris>
 
 ## Venue and travel
 

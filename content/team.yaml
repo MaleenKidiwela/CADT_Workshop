@@ -119,14 +119,15 @@ people:
       - {label: GitHub, url: "https://github.com/MaleenKidiwela"}
     published: true
 
-  - name: Jeff Harris
+  - name: Jeffrey Harris
     role: Organizing committee
-    affiliation: Affiliation to be announced
+    affiliation: École nationale des ponts et chaussées (ENPC)
+    photo: assets/img/people/jeffrey-harris.jpg  # Google Scholar profile, link from the maintainer
     group: Organizing committee
     published: true
     note: >-
-      Added to the committee by the maintainer, 24 November 2026. Add his title
-      and affiliation once confirmed.
+      Added to the committee by the maintainer, 24 November 2026. Affiliation
+      from the maintainer, 13 December 2026. Add his title once confirmed.
 
   - name: Anna Sulc
     role: Organizing committee
