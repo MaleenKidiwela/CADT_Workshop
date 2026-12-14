@@ -453,6 +453,10 @@ days:
     label: Day 3
     theme: Framing and synthesis
     date: 2026-12-17
+    # Wording from the maintainer, 13 December 2026.
+    caveat: >-
+      CAVEAT: the actual sequences and activities of Day Three will depend on the
+      level of progress on Day 2.
     summary: >-
       For invited participants. The morning plenary discusses goals, timelines,
       participants, organization, and potential funding scenarios, and selects the

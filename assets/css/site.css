@@ -349,6 +349,8 @@ figcaption .credit { display: block; margin-top: 0.2rem; }
 .tab-theme { font-family: var(--font-head); font-weight: 700; font-size: 1.05rem; }
 .tab-date { font-size: 0.85rem; opacity: 0.8; }
 .day-summary { color: var(--stone); max-width: 50rem; margin-bottom: 1.5rem; }
+.day-caveat { max-width: 50rem; margin: 0 0 1.25rem; padding: 1.1rem 1.4rem; }
+.day-caveat p { color: var(--ink); font-weight: 600; }
 .timeline { border-top: 1px solid var(--line); }
 .tl-item { display: grid; grid-template-columns: 130px 1fr; gap: 1.5rem; padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
 .tl-time { font-family: var(--font-head); font-weight: 700; color: var(--navy); padding-top: 0.1rem; }

@@ -263,6 +263,7 @@
       </div>
       {% for d in program.days %}
       <div class="panel" role="tabpanel" id="panel-{{ d.id }}" aria-labelledby="tab-{{ d.id }}"{% if not loop.first %} hidden{% endif %}>
+        {% if d.caveat %}<div class="callout day-caveat"><p>{{ d.caveat | md_inline }}</p></div>{% endif %}
         <p class="day-summary">{{ d.summary | md_inline }}</p>
         <ol class="timeline">
           {% for s in d.sessions %}

@@ -79,6 +79,7 @@ Icons available: `globe`, `layers`, `twin`, `wave`, `cloud`, `river`,
 - session `end`: optional end time ("HH:MM"), shown as a range after `time`
 - session `speakers`: list of `{name, about}`, one line per speaker; a name that matches `team.yaml` links to the card
 - `days[]`: `id`, `label`, `theme`, `date`, `summary` *(md)*, `sessions[]`
+- day `caveat` (optional) *(md)*: a highlighted note at the top of the day's tab
 - session: `time` (string), `title`, optional `type` (`plenary | talk |
   working | session | social | break`, default `session`), optional
   `description` *(md)*, optional `leads[]` (names; matching `team.yaml`
