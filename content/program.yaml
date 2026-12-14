@@ -204,7 +204,7 @@ days:
         end: "15:10"
         title: "The modelers respond: what do you want over the next two decades?"
         type: session
-        description: "Measurements: what, where, and how often? Moderator: Al Hermann."
+        description: "Measurements: what, where, and how often? Moderator: **Al Hermann**."
       - time: "15:10"
         end: "15:45"
         title: Coffee break and discussion
@@ -239,8 +239,8 @@ days:
         type: working
         description: >-
           The graphic of a pristine and a modern Urban Sea System goes up on the
-          large screen: which set of issues is yours? Moderators: Anna Sulc and
-          Jeff Harris.
+          large screen: which set of issues is yours? Moderators: **Anna Sulc**
+          and **Jeffrey Harris**.
       - time: "16:55"
         end: "17:15"
         title: "What happens on Days 2 and 3; breakout sign-up for the Day 2 focused sessions"
@@ -282,7 +282,7 @@ days:
         bullets:
           - "Breakout Group 1 (modules Marine Ecology Systems, Hydrodynamics & Marine Circulation, Watersheds & Runoff, Climate & Weather), led by Jan Newton and Kathryn Sobocinski"
           - "Breakout Group 2 (modules Hazards, Ports & Trade, Pollution, Climate & Water), led by Gary Greene with the UW Paros Geohazards Center"
-          - "Breakout Group 3 (Novel Tech & Autonomous Sensors), co-led by Dana Manalang and Jeff Harris"
+          - "Breakout Group 3 (Novel Tech & Autonomous Sensors), co-led by Dana Manalang and Jeffrey Harris"
           - "Breakout Group 4 (Diverse Data Stewardship), led by Jonathan Whiting, PNNL"
       - time: "10:30"
         end: "10:45"
@@ -373,7 +373,7 @@ days:
                 and which must be standardized? Which sensors fail first during an
                 event, and what would fill that gap?
             - title: "Breakout 3: Novel Technology and Autonomous Sensors, 10 to 20 Year Horizon"
-              leads: [Dana Manalang, Jeff Harris]
+              leads: [Dana Manalang, Jeffrey Harris]
               text: >-
                 This group will design an observing strategy that can be deployed
                 in the next five to ten years and can grow as new capabilities
