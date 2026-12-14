@@ -48,6 +48,9 @@ Files in `assets/img/people/`, cropped square from public profile photos.
   (December 2026); the same photo is on his ENPC Saint-Venant Hydraulics
   Laboratory page. Affiliation from the maintainer (December 2026).
   <https://lhsv.ip-paris.fr/membres/jeffrey-harris>
+- Tarang Khangaonkar: Puget Sound Institute profile photo, link supplied by
+  the maintainer (December 2026).
+  <https://www.pugetsoundinstitute.org/people/tarang-khangaonkar-ph-d-p-e/>
 
 ## Venue and travel
 

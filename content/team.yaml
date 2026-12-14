@@ -70,6 +70,7 @@ people:
     role: Speaker
     title: Director, Salish Sea Modeling Center
     affiliation: UW Center for Urban Waters and Pacific Northwest National Laboratory
+    photo: assets/img/people/tarang-khangaonkar.jpg  # Puget Sound Institute profile, link from the maintainer
     group: Speakers
     # Bio in his own words, sent to the maintainer on 17 November 2026.
     bio: >-
