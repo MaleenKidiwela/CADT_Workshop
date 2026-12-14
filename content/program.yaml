@@ -422,6 +422,32 @@ days:
             Where does the chain depend on a model or dataset that does not yet
             exist? Which decision could be made earlier if the chain worked end to
             end?
+        # Same cards as Day 3 potential breakouts A and B (YAML anchors).
+        - title: Potential breakouts
+          groups:
+            - &breakout_a
+              title: "Potential breakout A: Social-Ecological Models and the Twin as Regional Infrastructure"
+              leads: [Sara Jo Breslow, Phil Levin]
+              text: >-
+                This session will ask what work the twin should do in the world,
+                how its goals interface with people, and at what scale it could
+                become shared digital infrastructure for the region or parts of it.
+              questions: >-
+                What are the broad social goals of the twin? Which human decisions
+                and behaviors should it represent? What would make the region treat
+                it as essential infrastructure?
+            - &breakout_b
+              title: "Potential breakout B: On-Ramps from Science to Decision-Making"
+              leads: [Anna Sulc]
+              text: >-
+                Following the framework of salience, credibility and legitimacy,
+                this session will identify whose needs the twin serves, which
+                voices are missing, and how the project will convene, translate,
+                collaborate and mediate between science and management.
+              questions: >-
+                Who is the audience for each output, and do we know they need it?
+                What has worked or failed in past science-to-management efforts?
+                Who still needs to be contacted?
 
   - id: day-3
     label: Day 3
@@ -478,27 +504,8 @@ days:
       blocks:
         - title: Framing and synthesis
           groups:
-            - title: "Potential breakout A: Social-Ecological Models and the Twin as Regional Infrastructure"
-              leads: [Sara Jo Breslow, Phil Levin]
-              text: >-
-                This session will ask what work the twin should do in the world,
-                how its goals interface with people, and at what scale it could
-                become shared digital infrastructure for the region or parts of it.
-              questions: >-
-                What are the broad social goals of the twin? Which human decisions
-                and behaviors should it represent? What would make the region treat
-                it as essential infrastructure?
-            - title: "Potential breakout B: On-Ramps from Science to Decision-Making"
-              leads: [Anna Sulc]
-              text: >-
-                Following the framework of salience, credibility and legitimacy,
-                this session will identify whose needs the twin serves, which
-                voices are missing, and how the project will convene, translate,
-                collaborate and mediate between science and management.
-              questions: >-
-                Who is the audience for each output, and do we know they need it?
-                What has worked or failed in past science-to-management efforts?
-                Who still needs to be contacted?
+            - *breakout_a
+            - *breakout_b
             - title: "Potential breakout C: Education and Serious Games"
               text: >-
                 Building on the Chesapeake Bay Game, this session will consider how
