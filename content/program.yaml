@@ -422,8 +422,8 @@ days:
             Where does the chain depend on a model or dataset that does not yet
             exist? Which decision could be made earlier if the chain worked end to
             end?
-        # Same cards as Day 3 potential breakouts A and B (YAML anchors).
-        - title: Potential breakouts
+          # Same cards as Day 3 potential breakouts A and B (YAML anchors).
+          groups_heading: Potential breakouts
           groups:
             - &breakout_a
               title: "Potential breakout A: Social-Ecological Models and the Twin as Regional Infrastructure"

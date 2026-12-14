@@ -87,7 +87,8 @@ Icons available: `globe`, `layers`, `twin`, `wave`, `cloud`, `river`,
   is text *(md)*, or `{text, bullets[]}` for one level of sub-bullets
 - day `breakouts` (optional), shown below the day's timeline: `heading`,
   `blocks[]` with `title`, optional `intro`, `questions`, `outcome` *(md)*,
-  and optional `groups[]`. A group has `title`, optional `leads[]` (names;
+  optional `groups_heading` (a subheading above the cards), and optional
+  `groups[]`. A group has `title`, optional `leads[]` (names;
   matching `team.yaml` names become links), optional `leads_note` (text after
   the names, such as an institution), `text`, `questions`, `outcome` *(md)*
 

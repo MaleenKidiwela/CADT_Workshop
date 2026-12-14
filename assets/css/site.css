@@ -377,6 +377,7 @@ figcaption .credit { display: block; margin-top: 0.2rem; }
 .bo-block-title { font-size: 1rem; color: var(--teal-deep); margin-bottom: 0.75rem; }
 .bo-intro { color: var(--stone); max-width: 50rem; margin-bottom: 0.75rem; }
 .bo-block > .bo-facts { max-width: 50rem; }
+.bo-sub { font-size: 0.92rem; font-weight: 600; color: var(--ink); margin: 1.1rem 0 0.6rem; }
 .bo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 1rem; }
 .bo-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.35rem; }
 .bo-title { font-size: 1rem; line-height: 1.35; margin-bottom: 0.35rem; }

@@ -302,6 +302,7 @@
             </dl>
             {% endif %}
             {% if b.groups %}
+            {% if b.groups_heading %}<p class="bo-sub">{{ b.groups_heading }}</p>{% endif %}
             <div class="bo-grid">
               {% for g in b.groups %}
               <article class="bo-card">
