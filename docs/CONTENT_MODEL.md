@@ -30,7 +30,7 @@ describes a person, organization, or figure may carry `published: true|false`
 | `hero.heading_accent` | string | Substring of `heading` rendered in the accent color |
 | `hero.lead` | string (md) | Hero paragraph |
 | `hero.figure` | figure id | Figure shown beside the hero text |
-| `cta.primary`, `cta.secondary` | object | `label`, `url`, optional `new_window` |
+| `cta.primary`, `cta.secondary`, `cta.tertiary` | object | `label`, `url`, optional `new_window`. `tertiary` sits on its own row below the other two |
 | `nav` | list | `label`, `href` (anchors like `#program` or page files) |
 | `contact` | object | `name`, `email`, `note` |
 | `footer` | object | `tagline`, `attribution`, `copyright_holder`, `license_note` |

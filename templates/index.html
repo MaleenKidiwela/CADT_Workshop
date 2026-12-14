@@ -31,6 +31,9 @@
         {% if site.cta.primary %}<a class="btn btn-primary" href="{{ site.cta.primary.url }}"{% if site.cta.primary.new_window %} target="_blank" rel="noopener"{% endif %}>{{ site.cta.primary.label }}</a>{% endif %}
         {% if site.cta.secondary %}<a class="btn btn-ghost" href="{{ site.cta.secondary.url }}">{{ site.cta.secondary.label }}</a>{% endif %}
       </div>
+      {% if site.cta.tertiary %}<div class="actions actions-extra">
+        <a class="btn btn-ghost" href="{{ site.cta.tertiary.url }}"{% if site.cta.tertiary.new_window %} target="_blank" rel="noopener"{% endif %}>{{ site.cta.tertiary.label }}</a>
+      </div>{% endif %}
       {% if site.event.countdown_iso and site.status != 'archived' %}
       <p class="countdown" data-countdown="{{ site.event.countdown_iso }}" hidden>
         <span class="countdown-label">Starts in</span>

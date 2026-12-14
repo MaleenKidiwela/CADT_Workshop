@@ -79,6 +79,11 @@ cta:
   secondary:
     label: Venue and travel
     url: "#venue"
+  # Third button, on its own row below the first two.
+  tertiary:
+    label: Give Feedback
+    url: "https://forms.gle/d6q6L5oCRQwCYgDH9"
+    new_window: true
 
 nav:
   - {label: About, href: "#about"}

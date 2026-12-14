@@ -100,6 +100,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .btn-light { background: #fff; color: var(--navy); }
 .btn-light:hover { background: var(--teal-soft); }
 .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; margin-top: 1.8rem; }
+.actions-extra { margin-top: 0.8rem; }
 .chip {
   display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.22rem 0.65rem; border-radius: 999px;
   font-size: 0.74rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;

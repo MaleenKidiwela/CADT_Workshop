@@ -107,7 +107,7 @@ def main() -> int:
     for i, item in enumerate(site.get("nav") or []):
         req(item, ["label", "href"], f"{w} → nav[{i}]")
         check_url(item.get("href"), f"{w} → nav[{i}]")
-    for key in ("primary", "secondary"):
+    for key in ("primary", "secondary", "tertiary"):
         c = (site.get("cta") or {}).get(key)
         if c:
             req(c, ["label", "url"], f"{w} → cta.{key}")
