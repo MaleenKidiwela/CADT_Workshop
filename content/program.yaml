@@ -355,10 +355,6 @@ days:
                 what resolution and latency? Where are the largest observational
                 gaps between the watershed and marine models? Which forecasts would
                 managers use first?
-              outcome: >-
-                A table of each module's inputs, outputs, data sources, models and
-                contacts, which defines the interfaces an agent would call to run
-                or query each model.
             - title: "Breakout 2: Hazards, Ports and Supply Chains, Pollution"
               leads: [H. Gary Greene]
               leads_note: with the UW Paros GeoHazards Center
@@ -376,10 +372,6 @@ days:
                 operators? Which data can be shared across modules as they are,
                 and which must be standardized? Which sensors fail first during an
                 event, and what would fill that gap?
-              outcome: >-
-                Three to five hazard scenarios, each written as a chain of
-                triggers, affected assets and required data, which an agent could
-                follow to assemble an impact assessment.
             - title: "Breakout 3: Novel Technology and Autonomous Sensors, 10 to 20 Year Horizon"
               leads: [Dana Manalang, Jeff Harris]
               text: >-
@@ -398,11 +390,6 @@ days:
                 eDNA samples be co-registered with physical profiles? What would a
                 low-cost sensor kit for other urban seas contain, and who would
                 fund it?
-              outcome: >-
-                An inventory of observing platforms with their measured variables,
-                metadata standards and deployment status, so an agent can identify
-                which sensors can answer a given question and where a new sensor
-                would add the most information.
             - title: "Breakout 4: Data Stewardship"
               leads: [Jonathan Whiting]
               leads_note: PNNL
@@ -420,10 +407,6 @@ days:
                 decides access for each class of data, and how is that recorded?
                 How can communities contribute validated observations back into
                 the archive?
-              outcome: >-
-                A catalog schema and a set of access rules written so that an
-                agent can discover, retrieve and cite data while respecting
-                sovereignty and proprietary restrictions.
         - title: "Block 2, afternoon: interconnection breakouts"
           intro: >-
             After the report-out, participants regroup so that each afternoon group
@@ -439,12 +422,6 @@ days:
             Where does the chain depend on a model or dataset that does not yet
             exist? Which decision could be made earlier if the chain worked end to
             end?
-          outcome: >-
-            A linked workflow for each event, listing the order of model calls, the
-            data passed between them and the checks needed at each step. Together
-            with the morning tables, this is the specification of a multi-agent
-            system in which each module is a tool and the event workflow is the
-            plan.
 
   - id: day-3
     label: Day 3
@@ -511,9 +488,6 @@ days:
                 What are the broad social goals of the twin? Which human decisions
                 and behaviors should it represent? What would make the region treat
                 it as essential infrastructure?
-              outcome: >-
-                A list of social variables and decision points the twin should
-                represent, linked to the physical and ecological modules.
             - title: "Potential breakout B: On-Ramps from Science to Decision-Making"
               leads: [Anna Sulc]
               text: >-
@@ -525,10 +499,6 @@ days:
                 Who is the audience for each output, and do we know they need it?
                 What has worked or failed in past science-to-management efforts?
                 Who still needs to be contacted?
-              outcome: >-
-                A register of user groups, their priority questions and the form in
-                which they want answers. These become the tasks the agents are
-                built to serve and the criteria by which we evaluate them.
             - title: "Potential breakout C: Education and Serious Games"
               text: >-
                 Building on the Chesapeake Bay Game, this session will consider how
@@ -539,6 +509,3 @@ days:
                 Which processes are simple enough to explore in a game and still
                 faithful to the science? Which schools or programs would pilot it?
                 What role could students play as contributors of observations?
-              outcome: >-
-                A small set of guided scenarios and plain-language questions that
-                an agent could answer from the twin for classroom use.
